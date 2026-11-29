@@ -37,7 +37,7 @@ Total: **48,499** lines of code across **127** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 491 · **Forks**: 23 · **Open issues**: 24 · **Contributors**: 4
+- **Stars**: 493 · **Forks**: 23 · **Open issues**: 24 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **48,499** lines of code across **127** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-08-30 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last180d | 2026-06-01 | 0 | 1 | 2 | 0 | 0 | 1 |
-| 360d | 2025-12-03 | 15 | 6 | 4 | 13 | 11 | 38 |
-| last720d | 2024-12-08 | 15 | 6 | 4 | 13 | 11 | 39 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last180d | 2026-06-02 | 0 | 1 | 2 | 0 | 0 | 1 |
+| 360d | 2025-12-04 | 15 | 6 | 4 | 13 | 11 | 35 |
+| last720d | 2024-12-09 | 15 | 6 | 4 | 13 | 11 | 39 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for dawn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T06:02:49Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T05:21:02Z._
