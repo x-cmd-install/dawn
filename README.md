@@ -47,12 +47,12 @@ Total: **48,499** lines of code across **127** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last180d | 2026-06-15 | 0 | 1 | 3 | 0 | 0 | 1 |
-| 360d | 2025-12-17 | 6 | 4 | 5 | 7 | 7 | 10 |
-| last720d | 2024-12-22 | 15 | 6 | 5 | 13 | 11 | 39 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last180d | 2026-06-16 | 0 | 1 | 3 | 0 | 0 | 1 |
+| 360d | 2025-12-18 | 4 | 3 | 5 | 7 | 7 | 3 |
+| last720d | 2024-12-23 | 15 | 6 | 5 | 13 | 11 | 39 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for dawn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:30:10Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:27:16Z._
